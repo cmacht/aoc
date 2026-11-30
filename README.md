@@ -1,3 +1,12 @@
+# aoc2026
+https://adventofcode.com/2026
+
+## Daily Reflections
+
+### 01 - 
+
+<details>
+<summary>Daily Reflections for AoC 2024</summary>
 # aoc2024
 https://adventofcode.com/2024
 
@@ -104,3 +113,4 @@ on [HyperNeutrino](https://www.youtube.com/watch?v=pVfsmQSlVOQ) with a very nice
 - if `input-training` works but `input` doesn't, try with a modified `input-training` first (day6)
 - `map(int, num.split(','))` only works with a surrounding `list(...)` not `[...]`, which returns a `map object` (day2).
 Papierkorb explained: "`map()` returned einen iterator, den man mit `list()` umwandeln kann."
+</details>

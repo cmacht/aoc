@@ -3,10 +3,10 @@ import requests
 from pathlib import Path
 
 day = 1
-year = 2025
+year = 2026
 url = f'https://adventofcode.com/{year}/day/{day}/input'
 cookie = '''
-53616c7465645f5f7f6464a40b7a22b43e275030c6768b5bb37327c8969c7db4420cbc05249a6d92f57896565bfcd257b2c29dfa8055d6cf7f131b3832bc76bf
+53616c7465645f5fa95c8d7c1974bde6a34ee0a133392f842f3919024bfa64c8f7da82b4e90e75a88efb920a674576343698c8e182a1b59c456197cc36e16594
 '''
 s = requests.Session()
 s.cookies.set('session', cookie.strip())
