@@ -2,11 +2,11 @@ import os.path
 import requests
 from pathlib import Path
 
-day = 12
-year = 2024
+day = 1
+year = 2025
 url = f'https://adventofcode.com/{year}/day/{day}/input'
 cookie = '''
-53616c7465645f5f2e3a177a6852cd9f7e9aac4f2a1b213c992b004abfe606eed7be028b60c3af39d8e34ff55c17813a12e45f573446ece958abd203ed35aac6j
+53616c7465645f5f7f6464a40b7a22b43e275030c6768b5bb37327c8969c7db4420cbc05249a6d92f57896565bfcd257b2c29dfa8055d6cf7f131b3832bc76bf
 '''
 s = requests.Session()
 s.cookies.set('session', cookie.strip())
