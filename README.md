@@ -85,6 +85,17 @@ and could only be calculated with appropriate caching and recursion.
 While having a hunch what to do, I wasn't able to implement it myself and had to again rely
 on [HyperNeutrino](https://www.youtube.com/watch?v=pVfsmQSlVOQ) with a very nice solution.
 
+### 12 - areas
+...
+
+:%s/\(\p\)\p\@=/\1_/g
+    The : starts a command.
+    The % searches the whole document.
+    The \(\p\) will match and capture a printable symbol. You could replace \p with \w if you only wanted to match characters, for example.
+    The \p\@= does a lookahead check to make sure that the matched (first) \p is followed by another \p. This second one, i.e., \p\@= does not form part of the match. This is important.
+    In the replacement part, \1 fills in the matched (first) \p value, and the _ is a literal.
+    The last flag, g is the standard do them all flag.
+
 
 ## Learning
 - Use `row` and `column` instead of `x-axis` and `y-axis` because `grid[r][c]` is more intuitive/less confusing than `grid[y][x]`
