@@ -20,7 +20,7 @@ if not os.path.exists(path):
     os.makedirs(path)
 
 file = path / 'input'
-with open(file, 'a+') as f:
+with open(file, 'w') as f:
     f.write(r.text)
 
 files = ['test', f'puzzle{day}.py']

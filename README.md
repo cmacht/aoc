@@ -3,7 +3,16 @@ https://adventofcode.com/2026
 
 ## Daily Reflections
 
+### 00
+During preparation with aoc2025-2, I ran into a bug, where my prep-script would append the input multiple times (twice in my case),
+doubling the result. Also `float division 4/2` vs `integer division 4//2`.
+
 ### 01 - 
+
+
+
+
+
 
 <details>
 <summary>Daily Reflections for AoC 2024</summary>
