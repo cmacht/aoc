@@ -2,7 +2,7 @@ import os.path
 import requests
 from pathlib import Path
 
-day = 1
+day = 2
 year = 2026
 url = f'https://adventofcode.com/{year}/day/{day}/input'
 cookie = '''
